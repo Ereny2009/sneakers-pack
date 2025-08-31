@@ -1,0 +1,285 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+section{
+    width: 100%;
+    height: 100vh;
+    background-image: url(background.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: #fff;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    box-shadow: 0 0 8px rgba(0, 0,0 ,0.4 );
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+.logo{
+    font-size: 35px;
+    margin: 5px 0 ;
+    cursor: pointer;
+    position: relative;
+    left: -4%;
+}
+.color{
+    color: #c72092;
+}
+.logo span{
+color: #6c14d0;
+text-decoration: underline;
+}
+.links{
+    list-style: none;
+}
+.lists{
+    display: inline-block;
+    margin: 5px 15px;
+}
+.lists {
+    text-decoration: none;
+    color: #fff;
+    transition: 0.4s;
+}
+.lists:hover{
+    color: #c72092;
+}
+.main_content{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.main_text h1{
+    margin-top: 170px;
+    font-size: 90px;
+    line-height:70px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background: linear-gradient(to right, #c72092,#6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+}
+p{
+    font-size: 18px;
+    text-align: justify;
+    line-height: 21px;
+    position: relative;
+    top: 40px;
+    left: -5%;
+}
+.main_image{
+    width:850;
+    position: relative;
+    margin-top: 180px;
+    margin: left 10px;
+    left:-16%;
+}
+.social_icons{
+    position: absolute;
+    top: 50%;
+    left: 98%;
+    transform: translate(-50%,-59%);
+    font-size: 20px;
+}
+.social_icons i{
+    margin: 8px, 0;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+.social_icons i:hover{
+    color:#c72092;
+}
+.button{
+    position: absolute;
+    left: 8%;
+    top: 73%;
+    padding: 10px 20px;
+    border-radius: 30%;
+    background: linear-gradient(to right,#c72092,#6c14d0,#2f8af3);
+    text-decoration: none;
+}
+.button:hover{
+    transform: translateX(4px);
+}
+.button i{
+    color: white;
+}
+.button i:hover{
+    transform:translateX(6px);
+}
+
+/*Products*/
+#Products{
+    color: black;
+}
+.products{
+    width:100%;
+    height: 140vh;
+    padding: 25px 0;
+}
+
+.products h1{
+    margin: 35px 0;
+    font-size: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+    background: linear-gradient(to right, #c72092,#6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+} 
+.box{
+    display:flex;
+    flex-direction: row;
+    gap:20px ;
+    width: 90%;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+.card{
+    width: 250px;
+    height: 350px;
+    box-shadow: 0 0 8px #6c14d0;
+    border-radius: 5px;
+    text-align: center;
+    padding: 10px 20px ;
+    background: #f6f6f6;
+}
+.card h3{
+    font-size: 30px;
+}
+.card h4{
+    color: #616060bb;
+    font-size: 17px;
+}
+.card i{
+    color: goldenrod;
+    margin: 15px 0;
+    cursor: pointer;
+}
+.image{
+    width:150px;
+}
+.image1{
+    height: 150px;
+}
+.btn{
+    text-decoration: none;
+    padding: 10px 20px;
+    background: linear-gradient(to right, #6c14d0,#2f8af3,#c72092);
+    color: #fff;
+}
+/*About Us*/
+.about_us{
+    width: 100%;
+    height: 20vh;
+    background-color: #6c14d0;
+    color: black;
+
+}
+.head{
+    margin-top: 700px;
+    font-size: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+} 
+.about{
+    left: 70px;
+    color:white;
+}
+/*Review*/
+.review{
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 80px;
+    background-color: #f5f3f3b2;
+}
+
+h1{
+    font-size: 40px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+span{
+    background: linear-gradient(to right, #c72092,#6c14d0);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-left: 15px;
+}
+
+/* ✅ هنا بنظبط الكروت جنب بعض */
+.review_container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.review_card{
+    width: 300px;
+    background-color: #d6d6d6;
+    padding: 20px 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+}
+
+.card_top{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.profile_image{
+    width: 64px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 5px 0;
+    box-shadow:0 0 10px rgba(0,0,0,0.5);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.profile_image:hover{
+    transform: scale(1.2);
+}
+
+.profile_image img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.profile .name, .like{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.like{
+    color: goldenrod;
+}
+
+.text{
+    font-size: 14px;
+    line-height: 1.4;
+    padding-bottom: 19px;
+}
